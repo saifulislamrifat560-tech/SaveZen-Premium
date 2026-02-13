@@ -66,12 +66,20 @@ export const Settings: React.FC<SettingsProps> = ({ user, onUpdateUser, onLogout
                     onChange={e => setName(e.target.value)} 
                 />
                 
-                <Input 
-                    label="ইমেইল (পরিবর্তনযোগ্য নয়)" 
-                    value={user.email} 
-                    readOnly 
-                    className="opacity-50 cursor-not-allowed"
-                />
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <Input 
+                        label="ইমেইল (পরিবর্তনযোগ্য নয়)" 
+                        value={user.email} 
+                        readOnly 
+                        className="opacity-50 cursor-not-allowed bg-slate-800"
+                    />
+                    <Input 
+                        label="ফোন নম্বর (পরিবর্তনযোগ্য নয়)" 
+                        value={user.phone} 
+                        readOnly 
+                        className="opacity-50 cursor-not-allowed bg-slate-800"
+                    />
+                </div>
 
                 <Input 
                     label="মাসিক বাজেটের সীমা" 

@@ -50,6 +50,23 @@
         font-family: 'Hind Siliguri', sans-serif !important;
         opacity: 0.6;
       }
+
+      /* Recharts Focus Fix - Aggressive removal of white outlines */
+      .recharts-wrapper {
+        outline: none !important;
+      }
+      .recharts-surface:focus {
+        outline: none !important;
+      }
+      .recharts-layer path:focus, 
+      .recharts-layer rect:focus,
+      .recharts-sector:focus {
+        outline: none !important;
+      }
+      /* Remove default focus ring for all elements inside chart */
+      .recharts-wrapper *:focus {
+        outline: none !important;
+      }
     </style>
   <script type="importmap">
 {
@@ -61,7 +78,8 @@
     "react": "https://esm.sh/react@^19.2.4",
     "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
     "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
-    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "path": "https://esm.sh/path@^0.12.7"
   }
 }
 </script>
